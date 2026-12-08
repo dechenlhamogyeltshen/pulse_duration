@@ -202,7 +202,7 @@ for _, onecme in crlist.iterrows():
                                            rmin=rmin, rmax=rmax,
                                            dt_scale=4, dt=1*u.day,
                                            run_2d=False,
-                                           solver='huxt')
+                                           solver='hydro')
     
     #========================================================
     # Spheroidal cone cme
