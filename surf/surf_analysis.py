@@ -17,10 +17,10 @@ import sunpy
 from sunpy.coordinates import get_horizons_coord
 from appdirs import user_data_dir
 
-from surf import surf as s
-from surf.surf import zerototwopi
-from surf import surf_inputs as sin
-from surf import surf_insitu as sinsit
+import surf as s
+from surf import zerototwopi
+import surf_inputs as sin
+import surf_insitu as sinsit
 
 mpl.rc("axes", labelsize=16)
 mpl.rc("ytick", labelsize=16)

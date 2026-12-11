@@ -3,7 +3,7 @@
 import numpy as np
 from numba import njit
 
-from surf.surf import surf_constants
+from surf import surf_constants
 
 __all__ = [
     'CompressibleSolver',

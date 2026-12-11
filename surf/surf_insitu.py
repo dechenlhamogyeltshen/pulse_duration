@@ -31,8 +31,8 @@ import json
 import joblib
 import onnxruntime as ort
 
-from surf import surf as s
-from surf import surf_inputs as sin
+import surf as s
+import surf_inputs as sin
 
 
 def _is_compressible_solver(solver):

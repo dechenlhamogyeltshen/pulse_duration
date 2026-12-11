@@ -32,8 +32,8 @@ from scipy.io import netcdf_file, readsav
 from scipy import interpolate
 from sunpy.coordinates import sun
 
-from surf import surf as s
-from surf.surf import zerototwopi
+import surf as s
+from surf import zerototwopi
 
 def convert_hdf4_to_hdf5(hdf4_path, hdf5_path):
     """
