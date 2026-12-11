@@ -3376,7 +3376,10 @@ def _setup_dirs_():
 
     dirs = {'ephemeris': os.path.join(cwd, 'data', 'ephemeris', 'ephemeris.hdf5'),
             'example_inputs': os.path.join(cwd, 'data', 'example_inputs'),
-            'insitu': os.path.join(cwd, 'data', 'insitu')}
+            'insitu': os.path.join(cwd, 'data', 'insitu'),
+            'input': os.path.join(cwd, 'data', 'input'),
+            'output': os.path.join(cwd, 'data', 'output'),
+            'figures': os.path.join(cwd, 'figures')}
 
     # Use appdirs to get platform-specific user data directory
     base_dir = Path(user_data_dir("surf", ""))
