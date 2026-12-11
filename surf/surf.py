@@ -3512,7 +3512,7 @@ def solve_radial_compressible(v_bc_kms, rho_bc_kgm3, T_bc_K, model_time, time_ou
     - Uses SURF compressible methods based on HLLC with PLM or PCM reconstruction
     - Initializes with Parker nozzle solution for smooth startup
     """
-    from surf.surf_solvers import create_solver
+    from surf_solvers import create_solver
 
     KM_TO_M = 1e3  # m/km
     
