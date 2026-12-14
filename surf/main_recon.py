@@ -125,12 +125,12 @@ def spheroidal(onecme,model):
     cme_out = model.cmes[0]
 
     # Compute the transit time
-    stats = cme_out.compute_arrival_at_body('ACE')
+    stats = cme_out.compute_arrival_at_body('EARTH')
     tt = stats['t_transit'].value
     arrival_time = stats['t_arrive']
     
     # Find the arrival speed within 1 day of arrival
-    ace_series = surfA.get_observer_timeseries(model, observer='ACE')
+    ace_series = surfA.get_observer_timeseries(model, observer='EARTH')
     mask = (Time(ace_series['time']) >= arrival_time) & (
             Time(ace_series['time']) <= arrival_time + 1 * u.day)
     v_1au = ace_series.loc[mask, 'vsw'].max()
@@ -155,12 +155,12 @@ def fixed_duration(onecme,model,duration,rmin=rmin):
     cme_out = model.cmes[0]
 
     # Compute the transit time
-    stats = cme_out.compute_arrival_at_body('ACE')
+    stats = cme_out.compute_arrival_at_body('EARTH')
     tt = stats['t_transit'].value
     arrival_time = stats['t_arrive']
     
     # Find the arrival speed within 1 day of arrival
-    ace_series = surfA.get_observer_timeseries(model, observer='ACE')
+    ace_series = surfA.get_observer_timeseries(model, observer='EARTH')
     mask = (Time(ace_series['time']) >= arrival_time) & (
             Time(ace_series['time']) <= arrival_time + 1 * u.day)
     v_1au = ace_series.loc[mask, 'vsw'].max()
